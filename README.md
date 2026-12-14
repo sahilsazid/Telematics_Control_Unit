@@ -1,5 +1,5 @@
 # Telematics_Control_Unit🚀
-A Telematics Control Unit (TCU) is an electronic device installed in a vehicle that collects vehicle data, processes it, and communicates it to external systems like cloud platform via cellular networks (4G/5G), and CAN communication. Also GPS is used to track the live location of the vehicle.
+A Telematics Control Unit (TCU) is an electronic device installed in a vehicle that collects vehicle data, processes it, and communicates it to external systems like cloud platform (in our case we've used Adafruit IO as a cloud platform) via cellular networks (4G/5G), and though CAN communication device collects coolant temperature and Engine's RPM which is further converted into speed. Also GPS is used to track the live location of the vehicle, in this device NEO6M GPS module is used to fulfill this purpose.
 ## Final Year Project 
 
 ### Authors:
